@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="pt" class="js">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Fazenda Gonçalves — Agricultura e criação animal em Angola. Da nossa terra para a sua mesa." />
+  <title>Fazenda Gonçalves — Da nossa terra para a sua mesa</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+
+  <link rel="preload" as="image" href="assets/hero.jpg" fetchpriority="high" />
+</head>
+<body>
+
+  <!-- ================= NAVBAR ================= -->
+  <header class="nav" id="nav">
+    <div class="container nav-inner">
+      <a href="#inicio" class="logo" aria-label="Fazenda Gonçalves — Início">
+        <span class="logo-mark" aria-hidden="true"></span>
+        <span class="logo-text">Fazenda <em>Gonçalves</em></span>
+      </a>
+
+      <nav class="nav-links" aria-label="Navegação principal">
+        <a href="#inicio" class="nav-link active">Início</a>
+        <a href="#fazenda" class="nav-link">A Fazenda</a>
+        <a href="#produtos" class="nav-link">Produtos</a>
+        <a href="#producao" class="nav-link">Produção</a>
+        <a href="#sobre" class="nav-link">Sobre nós</a>
+        <a href="#contacto" class="nav-link">Contacto</a>
+      </nav>
+
+      <a href="#contacto" class="btn btn-cta nav-cta">Falar connosco</a>
+
+      <button class="nav-burger" id="navBurger" aria-label="Abrir menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <div class="menu-backdrop" id="menuBackdrop" aria-hidden="true"></div>
+
+  <!-- Menu mobile -->
+  <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+    <nav class="mobile-links">
+      <a href="#inicio" class="mobile-link">Início</a>
+      <a href="#fazenda" class="mobile-link">A Fazenda</a>
+      <a href="#produtos" class="mobile-link">Produtos</a>
+      <a href="#producao" class="mobile-link">Produção</a>
+      <a href="#sobre" class="mobile-link">Sobre nós</a>
+      <a href="#contacto" class="mobile-link">Contacto</a>
+    </nav>
+  </div>
+
+  <!-- ================= HERO ================= -->
+  <section class="hero" id="inicio">
+    <div class="hero-photo" aria-hidden="true">
+      <img src="assets/hero.jpg" alt="" class="hero-img" fetchpriority="high" decoding="async" />
+      <div class="hero-overlay"></div>
+    </div>
+
+    <div class="container hero-inner">
+      <div class="hero-content">
+        <p class="eyebrow hero-eyebrow">Produção agrícola · Angola</p>
+        <h1 class="hero-title">
+          <span class="line"><span class="mask"><span class="word">Da nossa</span></span></span>
+          <span class="line"><span class="mask"><span class="word">terra para</span></span></span>
+          <span class="line"><span class="mask"><span class="word italic">a sua mesa.</span></span></span>
+        </h1>
+        <p class="hero-sub">
+          Produzimos alimentos de qualidade em Angola, valorizando a nossa terra,
+          os nossos produtores e o futuro da agricultura nacional.
+        </p>
+        <div class="hero-actions">
+          <a href="#produtos" class="btn btn-primary">Conheça a nossa produção</a>
+          <a href="#contacto" class="btn btn-outline">Fale connosco</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-scroll" aria-hidden="true">
+      <span class="scroll-line"></span>
+      <span class="scroll-label">deslize</span>
+    </div>
+
+    <!-- Folha decorativa no canto do hero -->
+    <svg class="deco deco-hero-leaf" viewBox="0 0 80 80" fill="none" aria-hidden="true">
+      <path d="M40 66 C22 60 16 44 20 26 C38 22 56 26 66 40 C60 56 50 64 40 66 Z"
+            stroke="#fff" stroke-width="1.4" stroke-linecap="round" />
+      <path d="M40 66 L40 22" stroke="#fff" stroke-width="1.4" stroke-linecap="round" />
+      <path d="M40 52 C30 34 24 28 20 26" stroke="#fff" stroke-width="1" stroke-linecap="round" />
+    </svg>
+  </section>
+
+  <!-- ================= PRODUTOS DA TERRA ================= -->
+  <section class="section products" id="produtos">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="eyebrow dark">Catálogo</p>
+        <h2 class="section-title dark" data-split>Produtos da <em>nossa terra</em></h2>
+        <p class="section-sub dark-sub">
+          Cada produto começa na preparação da terra e termina na sua mesa —
+          cultivado com cuidado, responsabilidade e respeito pelo solo.
+        </p>
+      </div>
+
+      <div class="products-grid">
+        <article class="product-card">
+          <div class="product-media">
+            <img src="assets/prod-milho.jpg" alt="Milho cultivado na fazenda" loading="lazy" decoding="async" />
+            <span class="product-cat">Cereais</span>
+          </div>
+          <div class="product-body">
+            <h3>Milho</h3>
+            <p>Cultivado com cuidado desde a preparação da terra até à colheita.</p>
+            <span class="product-avail">● Em produção</span>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <div class="product-media">
+            <img src="assets/prod-campo.jpg" alt="Cultura de milho em campo" loading="lazy" decoding="async" />
+            <span class="product-cat">Cereais</span>
+          </div>
+          <div class="product-body">
+            <h3>Mandioca</h3>
+            <p>Raiz essencial da alimentação angolana, cultivada em larga escala.</p>
+            <span class="product-avail">● Em produção</span>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <div class="product-media">
+            <img src="assets/prod-tomate.jpg" alt="Tomate recém-colhido" loading="lazy" decoding="async" />
+            <span class="product-cat">Hortícolas</span>
+          </div>
+          <div class="product-body">
+            <h3>Tomate</h3>
+            <p>Colhido no ponto certo, fresco e cheio de sabor para o mercado.</p>
+            <span class="product-avail">● Em produção</span>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <div class="product-media">
+            <img src="assets/prod-hortala.jpg" alt="Hortaliças verdes da fazenda" loading="lazy" decoding="async" />
+            <span class="product-cat">Hortícolas</span>
+          </div>
+          <div class="product-body">
+            <h3>Hortaliças</h3>
+            <p>Cebola, repolho e outras verduras frescas, colhidas diariamente.</p>
+            <span class="product-avail">● Em produção</span>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <div class="product-media">
+            <img src="assets/prod-milho2.jpg" alt="Feijão e cereais da colheita" loading="lazy" decoding="async" />
+            <span class="product-cat">Leguminosas</span>
+          </div>
+          <div class="product-body">
+            <h3>Feijão</h3>
+            <p>Fonte de proteína, plantado em rotação para manter o solo saudável.</p>
+            <span class="product-avail">● Em produção</span>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <div class="product-media">
+            <img src="assets/colheita.jpg" alt="Produtos da colheita da fazenda" loading="lazy" decoding="async" />
+            <span class="product-cat">Frutas</span>
+          </div>
+          <div class="product-body">
+            <h3>Frutas</h3>
+            <p>Banana e outras frutas do clima generoso de Angola.</p>
+            <span class="product-avail">● Em produção</span>
+          </div>
+        </article>
+      </div>
+
+      <!-- Folha pequena decorativa -->
+      <svg class="deco deco-products" viewBox="0 0 60 90" fill="none" aria-hidden="true">
+        <path d="M30 84 C16 76 12 58 16 40 C32 36 48 40 54 56 C50 70 40 80 30 84 Z"
+              stroke="#C99A3D" stroke-width="1.2" stroke-linecap="round" opacity="0.5" />
+        <path d="M30 84 L30 38" stroke="#C99A3D" stroke-width="1.2" stroke-linecap="round" opacity="0.5" />
+      </svg>
+
+      <p class="products-note reveal">
+        <small>Esta é a nossa produção principal. Para disponibilidade atual e pedidos,
+        <a href="#contacto">fale connosco</a>.</small>
+      </p>
+    </div>
+  </section>
+
+  <!-- ================= A NOSSA TERRA (Sobre, editorial escuro) ================= -->
+  <section class="section land" id="fazenda">
+    <div class="container land-inner">
+      <div class="land-photo">
+        <img src="assets/maos.jpg" alt="Mãos de agricultor a trabalhar a terra" loading="lazy" decoding="async" />
+      </div>
+      <div class="land-content">
+        <p class="eyebrow light">A nossa terra</p>
+        <h2 class="land-title" data-split>Cultivamos mais do que <em>alimentos.</em></h2>
+        <p class="land-text">
+          Acreditamos que uma agricultura forte começa pelo respeito à terra.
+          Trabalhamos para produzir com qualidade, responsabilidade e uma visão
+          de longo prazo.
+        </p>
+        <p class="land-text mute">
+          Da preparação do solo ao reforço das famílias que trabalham connosco,
+          cada decisão é tomada pensando na terra e nas próximas gerações.
+        </p>
+        <a href="#sobre" class="btn btn-light">Conhecer a fazenda <span class="arrow">→</span></a>
+      </div>
+
+      <!-- Desenho de raízes junto ao texto -->
+      <svg class="deco deco-roots" viewBox="0 0 120 140" fill="none" aria-hidden="true">
+        <path d="M34 8 C34 60 36 92 40 128" stroke="#A8C3A0" stroke-width="1.3" stroke-linecap="round" opacity="0.6" />
+        <path d="M40 84 C26 92 20 110 16 128" stroke="#A8C3A0" stroke-width="1.1" stroke-linecap="round" opacity="0.55" />
+        <path d="M44 96 C60 104 70 118 76 130" stroke="#A8C3A0" stroke-width="1.1" stroke-linecap="round" opacity="0.55" />
+        <path d="M38 56 C22 60 12 68 8 82" stroke="#A8C3A0" stroke-width="1" stroke-linecap="round" opacity="0.5" />
+        <path d="M34 20 C18 24 8 30 3 42" stroke="#A8C3A0" stroke-width="1" stroke-linecap="round" opacity="0.5" />
+      </svg>
+    </div>
+  </section>
+
+  <!-- ================= PROCESSO DE PRODUÇÃO ================= -->
+  <section class="section process" id="producao">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="eyebrow dark">Como trabalhamos</p>
+        <h2 class="section-title dark" data-split>O processo de <em>produção</em></h2>
+        <p class="section-sub dark-sub">
+          Um trabalho organizado, da terra à distribuição, para garantir qualidade
+          em cada etapa.
+        </p>
+      </div>
+
+      <ol class="process-list">
+        <li class="process-item">
+          <span class="process-num">01</span>
+          <div class="process-text">
+            <h3>Preparação da terra</h3>
+            <p>Limpeza, aração e correção do solo para um bom plantio.</p>
+          </div>
+        </li>
+        <li class="process-item">
+          <span class="process-num">02</span>
+          <div class="process-text">
+            <h3>Plantio</h3>
+            <p>Escolha das sementes e plantio no tempo e espaçamento certos.</p>
+          </div>
+        </li>
+        <li class="process-item">
+          <span class="process-num">03</span>
+          <div class="process-text">
+            <h3>Crescimento</h3>
+            <p>Cuidados contínuos com a cultura, irrigação e fertilização.</p>
+          </div>
+        </li>
+        <li class="process-item">
+          <span class="process-num">04</span>
+          <div class="process-text">
+            <h3>Colheita</h3>
+            <p>Colheita no ponto certo, respeitando o ciclo de cada cultura.</p>
+          </div>
+        </li>
+        <li class="process-item">
+          <span class="process-num">05</span>
+          <div class="process-text">
+            <h3>Seleção</h3>
+            <p>Limpeza, triagem e seleção dos produtos com mais qualidade.</p>
+          </div>
+        </li>
+        <li class="process-item">
+          <span class="process-num">06</span>
+          <div class="process-text">
+            <h3>Distribuição</h3>
+            <p>Entrega dos produtos frescos a clientes e parceiros locais.</p>
+          </div>
+        </li>
+      </ol>
+
+      <!-- Linha orgânica de ligação -->
+      <svg class="deco deco-process" viewBox="0 0 200 120" fill="none" aria-hidden="true">
+        <path d="M0 90 C50 90 60 30 110 30 C160 30 150 90 200 90"
+              stroke="#2F6B3F" stroke-width="1.2" stroke-linecap="round" opacity="0.4" />
+        <path d="M40 100 C70 100 76 60 110 60" stroke="#2F6B3F" stroke-width="1" stroke-linecap="round" opacity="0.3" />
+      </svg>
+    </div>
+  </section>
+
+  <!-- ================= NOSSA PRODUÇÃO (Números) ================= -->
+  <section class="section stats" id="sobre">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="eyebrow light">Nossa produção</p>
+        <h2 class="land-title">Resultados que <em>falam</em> da nossa terra</h2>
+      </div>
+
+      <div class="stats-grid">
+        <div class="stat">
+          <span class="stat-num" data-count="0" data-prefix="" data-suffix="+">0</span>
+          <span class="stat-label">Hectares cultivados</span>
+          <small class="stat-placeholder">[inserir número]</small>
+        </div>
+        <div class="stat">
+          <span class="stat-num" data-count="0" data-prefix="" data-suffix="+">0</span>
+          <span class="stat-label">Toneladas produzidas</span>
+          <small class="stat-placeholder">[inserir número]</small>
+        </div>
+        <div class="stat">
+          <span class="stat-num" data-count="0" data-prefix="" data-suffix="+">0</span>
+          <span class="stat-label">Produtos agrícolas</span>
+          <small class="stat-placeholder">[inserir número]</small>
+        </div>
+        <div class="stat">
+          <span class="stat-num" data-count="0" data-prefix="" data-suffix="+">0</span>
+          <span class="stat-label">Famílias / parceiros</span>
+          <small class="stat-placeholder">[inserir número]</small>
+        </div>
+      </div>
+    </div>
+
+    <!-- Linhas topográficas decorativas -->
+    <svg class="deco deco-topo" viewBox="0 0 320 320" fill="none" aria-hidden="true">
+      <path class="topo-l" d="M160 160 C90 160 60 80 160 60 C240 40 260 130 200 150 C160 180 120 120 160 90"
+            stroke="#A8C3A0" stroke-width="1.2" opacity="0.35" />
+      <path class="topo-l" d="M160 190 C70 190 30 90 150 50 C250 20 290 160 200 190 C150 220 90 130 150 85"
+            stroke="#A8C3A0" stroke-width="1" opacity="0.22" />
+      <path class="topo-l" d="M160 220 C40 220 0 100 140 40 C260 -10 320 200 200 230 C130 260 60 140 140 85"
+            stroke="#A8C3A0" stroke-width="0.8" opacity="0.16" />
+    </svg>
+  </section>
+
+  <!-- ================= AGRICULTURA ANGOLANA ================= -->
+  <section class="section angola">
+    <div class="container angola-inner">
+      <div class="angola-map" aria-hidden="true">
+        <svg viewBox="0 0 200 220" class="angola-svg">
+          <path class="angola-shape"
+                d="M100 8 L133 22 L147 48 L136 78 L150 96 L138 118 L148 142 L132 168 L104 180 L78 168 L58 146 L62 120 L48 100 L56 72 L74 52 Z" />
+        </svg>
+      </div>
+      <div class="angola-text">
+        <p class="eyebrow dark">Angola</p>
+        <h2 class="section-title dark" data-split>Produção local. <em>Impacto local.</em></h2>
+        <p class="section-sub dark-sub">
+          Fazemos parte da agricultura que abastece o nosso país. Ao escolher a
+          Fazenda Gonçalves, está a apoiar produtores angolanos, a valorizar a
+          nossa terra e a construir um futuro de prosperidade para as nossas
+          comunidades.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= CONTACTO ================= -->
+  <section class="section contact" id="contacto">
+    <div class="container">
+      <div class="contact-head reveal">
+        <p class="eyebrow dark">Contacto</p>
+        <h2 class="section-title dark" data-split>Vamos levar a produção da nossa terra <em>mais longe.</em></h2>
+        <p class="section-sub dark-sub">
+          Entre em contacto connosco para conhecer os nossos produtos,
+          disponibilidade e oportunidades de parceria.
+        </p>
+      </div>
+
+      <div class="contact-actions reveal">
+        <a href="#" class="btn btn-primary btn-lg">WhatsApp</a>
+        <a href="tel:+244000000000" class="btn btn-dark btn-lg">Ligar agora</a>
+        <a href="mailto:contacto@fazendagoncalves.ao" class="btn btn-outline-dark btn-lg">Enviar mensagem</a>
+      </div>
+
+      <div class="contact-grid reveal">
+        <div class="contact-item">
+          <span class="contact-label">Telefone</span>
+          <span class="contact-value">+244 000 000 000</span>
+          <small class="contact-placeholder">[inserir número]</small>
+        </div>
+        <div class="contact-item">
+          <span class="contact-label">WhatsApp</span>
+          <span class="contact-value">+244 000 000 000</span>
+          <small class="contact-placeholder">[inserir número]</small>
+        </div>
+        <div class="contact-item">
+          <span class="contact-label">Email</span>
+          <span class="contact-value">contacto@fazendagoncalves.ao</span>
+        </div>
+        <div class="contact-item">
+          <span class="contact-label">Localização</span>
+          <span class="contact-value">Angola</span>
+          <small class="contact-placeholder">[inserir província]</small>
+        </div>
+      </div>
+    </div>
+
+    <!-- Ramo botânico junto às ações -->
+    <svg class="deco deco-contact" viewBox="0 0 90 110" fill="none" aria-hidden="true">
+      <path d="M45 8 C45 44 48 76 42 104" stroke="#2F6B3F" stroke-width="1.2" stroke-linecap="round" opacity="0.5" />
+      <path d="M45 34 C34 30 30 24 28 16" stroke="#2F6B3F" stroke-width="1" stroke-linecap="round" opacity="0.5" />
+      <path d="M47 48 C58 42 64 36 68 28" stroke="#2F6B3F" stroke-width="1" stroke-linecap="round" opacity="0.5" />
+      <path d="M48 66 C36 62 30 58 27 50" stroke="#2F6B3F" stroke-width="1" stroke-linecap="round" opacity="0.5" />
+      <path d="M46 84 C58 80 64 74 67 66" stroke="#2F6B3F" stroke-width="1" stroke-linecap="round" opacity="0.5" />
+    </svg>
+  </section>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="#inicio" class="logo logo-dark">
+            <span class="logo-mark" aria-hidden="true"></span>
+            <span class="logo-text">Fazenda <em>Gonçalves</em></span>
+          </a>
+          <p>Agricultura e criação animal com raízes profundas em Angola. Da nossa terra para a sua mesa.</p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Navegação</h4>
+          <a href="#inicio">Início</a>
+          <a href="#fazenda">A Fazenda</a>
+          <a href="#sobre">Sobre nós</a>
+        </div>
+        <div class="footer-col">
+          <h4>Produção</h4>
+          <a href="#produtos">Produtos</a>
+          <a href="#producao">Processo</a>
+          <a href="#contacto">Contacto</a>
+        </div>
+        <div class="footer-col">
+          <h4>Contacto</h4>
+          <span>Angola</span>
+          <a href="mailto:contacto@fazendagoncalves.ao">contacto@fazendagoncalves.ao</a>
+          <div class="footer-social">
+            <a href="#" aria-label="Instagram">Instagram</a>
+            <a href="#" aria-label="Facebook">Facebook</a>
+            <a href="#" aria-label="LinkedIn">LinkedIn</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© <span id="year"></span> Fazenda Gonçalves. Todos os direitos reservados.</span>
+        <span class="footer-made">Feito com orgulho em Angola</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============ CURSOR (desktop, discreto) ============ -->
+  <div class="cursor-dot" data-cursor-dot aria-hidden="true"></div>
+
+  <script src="vendor/gsap.min.js"></script>
+  <script src="vendor/ScrollTrigger.min.js"></script>
+  <script src="animations/hero.js"></script>
+  <script src="animations/scroll.js"></script>
+  <script src="animations/products.js"></script>
+  <script src="animations/cursor.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
